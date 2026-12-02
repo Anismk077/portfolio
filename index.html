@@ -698,6 +698,17 @@ dialog.sheet[open]{display:flex;flex-direction:column}
 .ctools li{font-size:13px}
 .vlogos{display:flex;gap:10px;margin:2px 0 10px}
 .vlogos svg{background:#fff;border:2px solid var(--ink);padding:4px;box-sizing:content-box}
+.vdef{margin:18px 0 16px;padding:10px 14px;border-left:5px solid var(--red);background:#fff;font-size:15px;line-height:1.45}
+.vdef b{margin-right:4px}
+.vcase{padding:18px 20px}
+.vhead{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.vhead .vlogos{margin:0}
+.vhead h3{margin:2px 0 0;font-size:19px}
+.vfacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:800px){.vfacts{grid-template-columns:1fr 1fr}}
+.vfacts div{border-top:2px dashed rgba(21,19,31,.22);padding-top:8px}
+.vfacts b{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--red)}
+.vfacts p{margin:4px 0 0;font-size:14px;line-height:1.4}
 </style>
 </head>
 <body>
@@ -977,10 +988,8 @@ dialog.sheet[open]{display:flex;flex-direction:column}
 <section id="veille" class="tone">
   <div class="wrap">
     <div class="ep"><span class="num">10</span><h2>Veille : le phishing</h2></div>
-    <div class="grid g2 vintro">
-      <article class="panel"><span class="kind">C'est quoi ?</span><h3>Une arnaque qui vise l'humain</h3><p style="margin:0">L'attaquant se fait passer pour un organisme de confiance (banque, fournisseur, service informatique) pour voler un mot de passe, de l'argent ou des données.</p></article>
-      <article class="panel"><span class="kind">Exemple connu</span><div class="vlogos"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 7l7.4 5.7c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><svg viewBox="0 0 48 48" width="34" height="34" aria-label="Facebook"><circle cx="24" cy="24" r="24" fill="#1877F2"/><path fill="#fff" d="M33 31l1-7h-7v-4.5c0-1.9.9-3.8 4-3.8h3.1V9.6S31.3 9 28.6 9c-5.6 0-9.3 3.4-9.3 9.6V24H13v7h6.3v17c1.3.2 2.5.3 3.8.3s2.6-.1 3.9-.3V31h6z"/></svg></div><h3>Google et Facebook : plus de 100 millions de dollars volés</h3><ul class="list"><li><b>Qui :</b> Evaldas Rimasauskas, un Lituanien.</li><li><b>Comment :</b> il crée une société au même nom que Quanta Computer, vrai fournisseur de matériel des deux géants, puis envoie aux comptables des mails avec de fausses factures et de faux contrats.</li><li><b>Ce qui a été volé :</b> de l'argent, par virement, de 2013 à 2015 : environ 23 millions de dollars à Google et 98 millions à Facebook, vers des comptes en Lettonie et à Chypre.</li><li><b>Fin :</b> 5 ans de prison en 2019, et 49,7 millions de dollars à rendre.</li></ul></article>
-    </div>
+    <p class="vdef"><b>C'est quoi ?</b> Une arnaque où l'attaquant se fait passer pour un organisme de confiance (banque, fournisseur, service informatique) pour voler un mot de passe, de l'argent ou des données.</p>
+    <article class="panel vcase"><div class="vhead"><div class="vlogos"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="Google"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 7l7.4 5.7c4.3-4 6.9-9.9 6.9-17.2z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><svg viewBox="0 0 48 48" width="34" height="34" aria-label="Facebook"><circle cx="24" cy="24" r="24" fill="#1877F2"/><path fill="#fff" d="M33 31l1-7h-7v-4.5c0-1.9.9-3.8 4-3.8h3.1V9.6S31.3 9 28.6 9c-5.6 0-9.3 3.4-9.3 9.6V24H13v7h6.3v17c1.3.2 2.5.3 3.8.3s2.6-.1 3.9-.3V31h6z"/></svg></div><div><span class="kind">Exemple connu</span><h3>Google et Facebook : plus de 100 millions de dollars volés</h3></div></div><div class="vfacts"><div><b>Qui</b><p>Evaldas Rimasauskas, un Lituanien.</p></div><div><b>Comment</b><p>Une fausse société au nom de Quanta Computer, leur vrai fournisseur, et de fausses factures envoyées aux comptables.</p></div><div><b>Ce qui a été volé</b><p>De l'argent par virement, de 2013 à 2015 : environ 23 M$ à Google et 98 M$ à Facebook.</p></div><div><b>La fin</b><p>5 ans de prison en 2019 et 49,7 M$ à rendre.</p></div></div></article>
     <div class="stats">
       <div class="stat"><strong>+70 %</strong><p>Le phishing est la 1re menace traitée par Cybermalveillance.gouv.fr en 2025.</p></div>
       <div class="stat"><strong>330</strong><p>Domaines saisis contre le kit Tycoon 2FA, qui contournait la double authentification (mars 2026).</p></div>
